@@ -1,5 +1,10 @@
 # VoiceBridge: Personalized Speech Assistant
 
+[![GitHub](https://img.shields.io/github/license/yagna-1/voicebridge-hackathon?style=flat-square)](LICENSE)
+[![Gemma 4 Good Hackathon](https://img.shields.io/badge/Gemma_4_Good-Hackathon-blue?style=flat-square)](https://www.kaggle.com/competitions/gemma-4-good-hackathon)
+[![Unsloth](https://img.shields.io/badge/Fine--tuned_with-Unsloth-orange?style=flat-square)](https://unsloth.ai)
+[![Android](https://img.shields.io/badge/Platform-Android-green?style=flat-square)]()
+
 VoiceBridge is an offline Android assistant for users with speech impairment (dysarthria and related conditions). It fine-tunes Gemma 4 on a single user's voice and runs on-device for private, low-latency voice control.
 
 This repository is organized so a 3-person team can execute the hackathon plan in parallel:
