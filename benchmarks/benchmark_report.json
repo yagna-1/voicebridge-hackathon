@@ -1,0 +1,23 @@
+{
+  "model": "gemma-4-e4b personalized",
+  "user_profile": "Replace with your user profile",
+  "training_data": {
+    "train_samples": 0,
+    "val_samples": 0
+  },
+  "metrics": {
+    "WER_before": 0.0,
+    "WER_after": 0.0,
+    "WER_relative_improvement": "0.0%",
+    "CER_before": 0.0,
+    "CER_after": 0.0,
+    "CER_relative_improvement": "0.0%"
+  },
+  "deployment": {
+    "runtime": "LiteRT-LM",
+    "quantization": "Q4_K_M",
+    "device": "Replace with target Android device",
+    "avg_latency_ms": 0,
+    "offline": true
+  }
+}

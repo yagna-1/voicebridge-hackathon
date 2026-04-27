@@ -1,0 +1,11 @@
+unsloth
+unsloth_zoo
+torch
+numpy
+librosa
+soundfile
+datasets
+trl
+transformers
+jiwer
+huggingface_hub

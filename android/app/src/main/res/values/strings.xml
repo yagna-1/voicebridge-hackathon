@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">VoiceBridge</string>
+    <string name="speak">Speak</string>
+    <string name="record">Record</string>
+</resources>

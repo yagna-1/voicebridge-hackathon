@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VoiceBridge Browser Demo</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>VoiceBridge Browser Demo</h1>
+    <p class="muted">
+      Fallback mode for teams without Android Studio. Collect recordings and demo command parsing from any browser.
+    </p>
+
+    <section class="card">
+      <h2>1) Guided Data Collection</h2>
+      <div class="row">
+        <button id="btnPrev">Previous</button>
+        <button id="btnNext">Next</button>
+        <span id="progress">0 / 0</span>
+      </div>
+      <div class="sentence" id="sentenceText">Loading sentence...</div>
+
+      <div class="row">
+        <button id="btnStartRecord">Start Recording</button>
+        <button id="btnStopRecord" disabled>Stop</button>
+        <button id="btnUpload" disabled>Upload Recording</button>
+      </div>
+      <div class="status" id="recordingStatus">Waiting...</div>
+      <audio id="playback" controls></audio>
+    </section>
+
+    <section class="card">
+      <h2>2) Command Demo (No Speech Required)</h2>
+      <input id="commandInput" type="text" value="call my doctor" />
+      <div class="row">
+        <button id="btnRunCommand">Parse Command</button>
+      </div>
+      <pre id="commandResult">{}</pre>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

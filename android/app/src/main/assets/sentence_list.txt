@@ -1,0 +1,195 @@
+001	The birch canoe slid on the smooth planks
+002	Glue the sheet to the dark blue background
+003	It is easy to tell the depth of a well
+004	These days a chicken leg is a rare dish
+005	Rice is often served in round bowls
+006	The juice of lemons makes fine punch
+007	The box was thrown beside the parked truck
+008	The hogs were fed chopped corn and garbage
+009	Four hours of steady work faced us
+010	Large size in stockings is hard to sell
+011	The boy was there when the sun rose
+012	A rod is used to catch pink salmon
+013	The source of the huge river is the clear spring
+014	Kick the ball straight and follow through
+015	Help the woman get back to her feet
+016	A pot of tea helps to pass the evening
+017	Smoky fires lack flame and heat
+018	The soft cushion broke the boy's fall
+019	The salt breeze came across from the sea
+020	The girl at the booth sold fifty bonds
+021	The small pup gnawed a hole in the sock
+022	The fish twisted and turned on the bent hook
+023	Press the pants and sew a button on the vest
+024	The swan dive was far short of perfect
+025	The beauty of the view stunned the young boy
+026	Two blue fish swam under the wooden dock
+027	Please move the black trunk to the front room
+028	The quick wind chilled the old brick wall
+029	We saw the bright moon over the quiet lake
+030	The shy fox jumped past the frozen creek
+031	Bring warm soup and bread for lunch
+032	The tiny seed grew into a tall tree
+033	The farmer fixed the broken fence at dawn
+034	A bright star hung over the distant hill
+035	The child drew seven red circles on paper
+036	My friend packed three books in her bag
+037	The train arrived before the morning rain
+038	The baker mixed flour sugar and milk
+039	Please wash the green plate in warm water
+040	The young doctor checked the patient slowly
+041	The quiet cat slept near the heater
+042	A silver coin dropped onto the tiled floor
+043	The strong horse pulled the wooden cart
+044	Please close the window before the storm
+045	The baby smiled when the song began
+046	They planted roses beside the stone path
+047	The river flowed under the narrow bridge
+048	The heavy door opened with a loud creak
+049	The pilot flew above the white clouds
+050	The teacher wrote neat lines on the board
+051	We carried fruit and water to the picnic
+052	The kitten chased a feather across the room
+053	Please turn the page and read aloud
+054	The red lamp glowed near the sofa
+055	The baker baked fresh buns every dawn
+056	The captain steered the ship through fog
+057	The painter used blue and yellow paint
+058	A gentle breeze moved the tall grass
+059	The child counted shells along the shore
+060	Please place the keys beside the phone
+061	The market opened early on Friday
+062	The music played softly through the hall
+063	The glass jar held bright marbles
+064	A quiet owl watched from the branch
+065	They built a fire near the riverbank
+066	The doctor asked for a clear answer
+067	Please fold the blanket and tidy the bed
+068	The rabbit hid under the wooden bench
+069	A warm coat helps in winter wind
+070	The mechanic fixed the noisy engine
+071	The singer held the final note
+072	Please write your name on this line
+073	The artist framed the photo in black wood
+074	We walked slowly past the flower shop
+075	The child drank juice after the game
+076	A thin cloud covered the bright sun
+077	The chef sliced onions with a sharp knife
+078	Please carry the bag to the car
+079	The engineer checked the steel bridge
+080	The actor learned every line by heart
+081	We heard thunder behind the hills
+082	The puppy barked at the mail truck
+083	Please keep your hands on the table
+084	The candle burned beside the window
+085	The student solved the math problem
+086	The gardener watered plants before noon
+087	Please stand near the yellow marker
+088	The driver parked beside the market
+089	The referee blew the whistle twice
+090	The phone rang during dinner
+091	Please return the borrowed book tomorrow
+092	The child lost one shoe in mud
+093	The coach praised the whole team
+094	A bright kite flew over the field
+095	Please open the drawer and take notes
+096	The librarian sorted books by title
+097	The nurse measured blood pressure carefully
+098	The mountain path was steep and rocky
+099	Please tap the screen to continue
+100	The rain stopped before sunset
+101	Call my mom
+102	Call my dad
+103	Call my doctor
+104	Call my sister
+105	Call my brother
+106	Call emergency contact
+107	Send a message to mom saying I am home
+108	Send a message to dad saying I need help
+109	Send a message to my doctor saying I am on my way
+110	Send a message to my caregiver saying please call me
+111	Send a message saying I will be late
+112	Send a message saying I arrived safely
+113	Set an alarm for seven in the morning
+114	Set an alarm for eight in the morning
+115	Set an alarm for nine in the morning
+116	Set an alarm for six in the evening
+117	Set an alarm for ten tonight
+118	Set an alarm for noon
+119	Set a reminder for medication at noon
+120	Set a reminder for therapy at five
+121	Set a reminder for water every two hours
+122	Set a reminder for exercise at six
+123	Open WhatsApp
+124	Open messages
+125	Open phone
+126	Open camera
+127	Open maps
+128	Open calendar
+129	Open settings
+130	Open YouTube
+131	Read my last message
+132	Read my unread messages
+133	Read my notifications
+134	Read this text for me
+135	Read the screen aloud
+136	What time is it right now
+137	What is the weather today
+138	What is on my calendar today
+139	What is my next reminder
+140	Turn on the flashlight
+141	Turn off the flashlight
+142	Increase the volume
+143	Decrease the volume
+144	Mute the phone
+145	Unmute the phone
+146	Take a photo
+147	Take a picture of this sign
+148	Scan this document
+149	Read the text on this label
+150	Read the text on this board
+151	Navigate to the nearest hospital
+152	Navigate to home
+153	Navigate to the pharmacy
+154	Navigate to my clinic
+155	Find the nearest ATM
+156	Find the nearest grocery store
+157	I need help immediately
+158	I am feeling unwell
+159	Please call for help
+160	Please send my location
+161	Please contact my caregiver
+162	Play my playlist
+163	Play relaxing music
+164	Pause the music
+165	Resume the music
+166	Next song
+167	Previous song
+168	Start voice notes
+169	Stop voice notes
+170	Save this recording
+171	Delete this recording
+172	Repeat what you heard
+173	Did you understand me
+174	Try again slowly
+175	Clear the current text
+176	Submit this command
+177	Cancel this action
+178	Go back to home screen
+179	Show my contacts
+180	Search for my doctor
+181	Search for nearby clinics
+182	Search for wheelchair services
+183	Book a ride to the hospital
+184	Book a ride to home
+185	Share my ETA with family
+186	Answer the call
+187	Reject the call
+188	Speaker on
+189	Speaker off
+190	Start Bluetooth
+191	Stop Bluetooth
+192	Start WiFi
+193	Stop WiFi
+194	Lock the screen
+195	Unlock with voice

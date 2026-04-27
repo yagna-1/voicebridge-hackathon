@@ -1,0 +1,32 @@
+# Android
+android/.gradle/
+android/local.properties
+android/**/build/
+android/*.iml
+android/.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Data / model artifacts
+*.wav
+*.gguf
+*.safetensors
+*.litertlm
+*.ckpt
+*.pt
+*.bin
+*.zip
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
